@@ -80,6 +80,9 @@ Encrypted, self-destructing folders that vanish after a countdown — no server,
 <p align="center">
   <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Kishore-version01&theme=tokyonight" alt="Kishore Kumar's GitHub profile summary" />
 </p>
+<p align="center">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=SirThamizhan&theme=tokyonight" alt="Kishore Kumar's GitHub profile summary" />
+</p>
 
 ---
 
